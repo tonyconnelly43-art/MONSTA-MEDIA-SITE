@@ -6,6 +6,7 @@ import { BrandMark } from '@/components/BrandMark';
 import { BrandTransformation } from '@/components/BrandTransformation';
 import { Container } from '@/components/Container';
 import { CTAButton } from '@/components/CTAButton';
+import { GoogleReviews } from '@/components/GoogleReviews';
 import { GoogleReviewsBadge } from '@/components/GoogleReviewsBadge';
 import { ProcessSteps } from '@/components/ProcessSteps';
 import { RecentWork } from '@/components/RecentWork';
@@ -191,6 +192,8 @@ export default async function HomePage({
       <ProcessSteps />
 
       <WhyChooseMonsta />
+
+      <GoogleReviews />
 
       <section className="bg-brand-navy-light py-16 md:py-20">
         <Container>
