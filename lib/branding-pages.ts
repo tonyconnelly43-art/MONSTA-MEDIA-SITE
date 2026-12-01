@@ -7,6 +7,9 @@ export type BrandingPage = {
   intro: string;
   sections: { heading: string; body: string }[];
   faqs: { question: string; answer: string }[];
+  // Slug of a lib/work.ts item to showcase as a concrete example on this page.
+  exampleWorkSlug?: string;
+  relatedLinks?: { label: string; href: string }[];
 };
 
 export const brandingPages: BrandingPage[] = [
@@ -68,6 +71,11 @@ export const brandingPages: BrandingPage[] = [
         question: 'Can you match my existing logo and colors?',
         answer: 'Yes, or we can build a new brand identity from scratch if you\'re rebranding — either way, your wrap will match your website, uniforms, and signage.',
       },
+    ],
+    relatedLinks: [
+      { label: 'How Much Does a Van Wrap Cost?', href: '/blog/how-much-does-a-van-wrap-cost' },
+      { label: 'Try the Van Wrap Test', href: '/wrap-tester' },
+      { label: 'Plumbing Company Branding', href: '/branding/branding-for-plumbing-companies' },
     ],
   },
   {
@@ -162,13 +170,13 @@ export const brandingPages: BrandingPage[] = [
   },
   {
     slug: 'branding-for-plumbing-companies',
-    keyword: 'branding for plumbing companies',
-    h1: 'Branding for Plumbing Companies in Cleveland & Northfield, OH',
-    metaTitle: 'Branding for Plumbing Companies | Cleveland & Northfield, OH',
+    keyword: 'plumbing company branding',
+    h1: 'Plumbing Company Branding in Cleveland & Northfield, OH',
+    metaTitle: 'Plumbing Branding & Plumbing Company Branding | Cleveland & Northfield, OH',
     metaDescription:
-      'Monsta Media & Design builds brands, van wraps, and uniform systems for plumbing companies in Cleveland, Northfield, and Northeast Ohio. Look as reliable as the work you do.',
+      'Monsta Media & Design builds plumbing branding — logos, van wraps, and uniform systems — for plumbing companies in Cleveland, Northfield, and Northeast Ohio. Look as reliable as the work you do.',
     intro:
-      'A plumbing call is almost always urgent, and the homeowner is judging trustworthiness in seconds. We build brand identities, van wraps, and uniform systems for plumbing companies in Cleveland and Northfield, Ohio that read as established and reliable the moment your truck pulls up.',
+      'A plumbing call is almost always urgent, and the homeowner is judging trustworthiness in seconds. Plumbing branding is the thing that closes that trust gap before a word is spoken, which is why we build plumbing company branding — logo, van wrap, and uniform systems — for plumbers in Cleveland and Northfield, Ohio that read as established and reliable the moment your truck pulls up.',
     sections: [
       {
         heading: 'Plumbing Is a Trust Business First',
@@ -188,6 +196,16 @@ export const brandingPages: BrandingPage[] = [
         question: 'Can you design around an existing plumbing brand instead of starting over?',
         answer: 'Yes — we can refresh your current colors and identity, or build a full brand system from scratch if you\'re rebranding.',
       },
+      {
+        question: 'What does plumbing branding usually cost?',
+        answer: 'It depends on what you need built. See our breakdown of what drives van wrap pricing specifically, or get a free brand review and we\'ll give you real numbers for your situation.',
+      },
+    ],
+    exampleWorkSlug: 'kraken-plumbing',
+    relatedLinks: [
+      { label: 'Van Wrap Design for Contractors', href: '/branding/van-wrap-design-for-contractors' },
+      { label: 'How Much Does a Van Wrap Cost?', href: '/blog/how-much-does-a-van-wrap-cost' },
+      { label: 'Try the Van Wrap Test', href: '/wrap-tester' },
     ],
   },
   {

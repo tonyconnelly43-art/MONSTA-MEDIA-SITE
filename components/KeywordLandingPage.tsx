@@ -1,12 +1,18 @@
 import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
 import { Container } from './Container';
 import { CTAButton } from './CTAButton';
 import { JsonLd } from './JsonLd';
+import { WorkCard } from './WorkCard';
 import { breadcrumbJsonLd, serviceJsonLd } from '@/lib/seo';
 import type { BrandingPage } from '@/lib/branding-pages';
+import { workItems } from '@/lib/work';
 
 export function KeywordLandingPage({ page }: { page: BrandingPage }) {
   const path = `/branding/${page.slug}`;
+  const exampleWork = page.exampleWorkSlug
+    ? workItems.find((item) => item.slug === page.exampleWorkSlug)
+    : undefined;
 
   return (
     <>
@@ -49,6 +55,18 @@ export function KeywordLandingPage({ page }: { page: BrandingPage }) {
           ))}
         </div>
 
+        {exampleWork && (
+          <div className="mt-16">
+            <h2 className="font-display text-2xl text-brand-navy">See It Built Out</h2>
+            <p className="mt-2 max-w-2xl text-brand-navy/70">
+              A real example of this kind of work from our portfolio.
+            </p>
+            <div className="mt-6 max-w-sm">
+              <WorkCard item={exampleWork} />
+            </div>
+          </div>
+        )}
+
         <div className="mt-16">
           <h2 className="font-display text-2xl text-brand-navy">Frequently Asked Questions</h2>
           <dl className="mt-6 space-y-6">
@@ -60,6 +78,25 @@ export function KeywordLandingPage({ page }: { page: BrandingPage }) {
             ))}
           </dl>
         </div>
+
+        {page.relatedLinks && page.relatedLinks.length > 0 && (
+          <div className="mt-16 border-t border-brand-navy/10 pt-10">
+            <h2 className="font-display text-xl text-brand-navy">Related</h2>
+            <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-3">
+              {page.relatedLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="inline-flex items-center gap-1.5 font-semibold text-brand-red hover:underline"
+                  >
+                    {link.label}
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </Container>
 
       <section className="bg-brand-cream py-16">

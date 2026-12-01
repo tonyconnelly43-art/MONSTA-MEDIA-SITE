@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { Container } from '@/components/Container';
 import { CTAButton } from '@/components/CTAButton';
 import { WrapTester } from '@/components/WrapTester';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Wrap Reality Check — Free Tool',
+  title: 'Free Van Wrap Test — 2-Second Wrap Test | Wrap Reality Check',
   description:
-    'Upload your van wrap and see how it actually reads from a distance, in a mirror, at dusk, or to a colorblind driver — not just how it looks on your screen.',
+    'Run a free Van Wrap Test on your design. Our 2-Second Wrap Test shows how your wrap actually reads from a distance, at a squint, or in a quick glance — not just how it looks zoomed in on your screen.',
   path: '/wrap-tester',
 });
 
@@ -32,14 +33,15 @@ export default function WrapTesterPage() {
       <section className="bg-brand-navy py-16 text-white md:py-20">
         <Container>
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">
-            A Free Tool From Monsta Media
+            A Free Van Wrap Test From Monsta Media
           </p>
           <h1 className="mt-4 font-display text-5xl leading-[1.05] text-white md:text-6xl">
-            Wrap Reality Check
+            Wrap Reality Check: The 2-Second Wrap Test
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-brand-cream/80">
-            A driver gives your van about two seconds. Upload your wrap and see what actually survives
-            distance, a squint, and a quick glance &mdash; not just how it looks zoomed in on your
+            A driver gives your van about two seconds. This free van wrap test uploads your design and
+            runs it through a 2-second wrap test &mdash; distance, a squint, and a quick glance &mdash;
+            so you see what actually survives on the road, not just how it looks zoomed in on your
             screen.
           </p>
         </Container>
@@ -86,6 +88,17 @@ export default function WrapTesterPage() {
             <CTAButton href="/work/van-wraps" variant="secondary">
               See Our Van Wrap Work
             </CTAButton>
+          </div>
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm">
+            <Link href="/branding/van-wrap-design-for-contractors" className="font-semibold text-brand-cream/80 underline hover:text-white">
+              Van Wrap Design for Contractors
+            </Link>
+            <Link href="/blog/how-much-does-a-van-wrap-cost" className="font-semibold text-brand-cream/80 underline hover:text-white">
+              How Much Does a Van Wrap Cost?
+            </Link>
+            <Link href="/branding/branding-for-plumbing-companies" className="font-semibold text-brand-cream/80 underline hover:text-white">
+              Plumbing Company Branding
+            </Link>
           </div>
         </Container>
       </section>
