@@ -165,7 +165,10 @@ export default async function HomePage({
       <section className="bg-brand-red/5 py-10">
         <Container className="flex flex-col items-center justify-between gap-5 text-center md:flex-row md:text-left">
           <div>
-            <p className="font-display text-xl text-brand-navy md:text-2xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">
+              Brand Builder Tool
+            </p>
+            <p className="mt-2 font-display text-xl text-brand-navy md:text-2xl">
               Not Sure What You Need?
             </p>
             <p className="mt-1 text-brand-navy/70">
@@ -173,7 +176,7 @@ export default async function HomePage({
               or all of it &mdash; and we&apos;ll send you a real quote.
             </p>
           </div>
-          <CTAButton href="/brand-builder">Try the Brand Builder</CTAButton>
+          <CTAButton href="/brand-builder">Try It Now</CTAButton>
         </Container>
       </section>
 
