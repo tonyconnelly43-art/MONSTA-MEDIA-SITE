@@ -47,7 +47,7 @@ export default function WrapTesterPage() {
         </Container>
       </section>
 
-      <section className="bg-brand-navy-light py-12 md:py-16">
+      <section className="bg-brand-navy py-12 md:py-16">
         <Container>
           <WrapTester />
         </Container>

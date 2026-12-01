@@ -17,7 +17,7 @@ export function BrandTransformation({
   promoLabel?: string;
 }) {
   return (
-    <section className="bg-brand-navy-light py-20 text-white">
+    <section className="bg-brand-navy py-20 text-white">
       <Container>
         <div className="text-center">
           <h2 className="font-display text-3xl text-white md:text-4xl">Show Up Like The Obvious Choice</h2>

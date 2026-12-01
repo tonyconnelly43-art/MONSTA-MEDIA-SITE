@@ -213,7 +213,7 @@ export default async function HomePage({
 
       <GoogleReviews />
 
-      <section className="bg-brand-navy-light py-16 md:py-20">
+      <section className="bg-brand-navy py-16 md:py-20">
         <Container>
           <div className="text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">
