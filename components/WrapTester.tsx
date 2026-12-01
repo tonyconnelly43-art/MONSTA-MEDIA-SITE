@@ -89,7 +89,7 @@ export function WrapTester() {
   const activeTest = TESTS.find((t) => t.id === activeId) ?? TESTS[0];
 
   return (
-    <div className="rounded-chunky border-2 border-white/10 bg-brand-navy-light/40 p-5 sm:p-8">
+    <div className="rounded-chunky border-2 border-white/10 bg-brand-navy-light p-5 sm:p-8">
       <SvgFilterDefs />
 
       <div className="flex flex-wrap items-center gap-3">

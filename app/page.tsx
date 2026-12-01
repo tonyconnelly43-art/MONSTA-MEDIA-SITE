@@ -213,8 +213,42 @@ export default async function HomePage({
 
       <GoogleReviews />
 
-      <section className="bg-brand-navy py-16 md:py-20">
-        <Container>
+      <section className="relative overflow-hidden bg-brand-navy py-16 md:py-20">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 text-white/[0.06] bg-monster-dots" />
+
+        <svg
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-10 top-0 hidden h-full w-[55%] md:block"
+          viewBox="0 0 600 680"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M 560 0 Q 440 220 380 680"
+            fill="none"
+            stroke="white"
+            strokeOpacity="0.07"
+            strokeWidth="26"
+            strokeLinecap="round"
+          />
+          <path
+            d="M 480 0 Q 370 220 320 680"
+            fill="none"
+            stroke="white"
+            strokeOpacity="0.09"
+            strokeWidth="18"
+            strokeLinecap="round"
+          />
+          <path
+            d="M 410 0 Q 310 220 270 680"
+            fill="none"
+            stroke="#D62828"
+            strokeOpacity="0.14"
+            strokeWidth="12"
+            strokeLinecap="round"
+          />
+        </svg>
+
+        <Container className="relative">
           <div className="text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">
               A Free Tool From Monsta Media
