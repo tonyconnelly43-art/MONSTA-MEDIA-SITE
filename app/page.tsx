@@ -162,6 +162,21 @@ export default async function HomePage({
         </div>
       </section>
 
+      <section className="bg-brand-red/5 py-10">
+        <Container className="flex flex-col items-center justify-between gap-5 text-center md:flex-row md:text-left">
+          <div>
+            <p className="font-display text-xl text-brand-navy md:text-2xl">
+              Not Sure What You Need?
+            </p>
+            <p className="mt-1 text-brand-navy/70">
+              Pick exactly what you&apos;re looking for &mdash; logo, van wrap, uniforms, print, website,
+              or all of it &mdash; and we&apos;ll send you a real quote.
+            </p>
+          </div>
+          <CTAButton href="/brand-builder">Try the Brand Builder</CTAButton>
+        </Container>
+      </section>
+
       <RecentWork />
 
       <section className="py-20">
