@@ -70,7 +70,18 @@ export default function PackagesPage() {
           ))}
         </div>
 
-        <div className="mx-auto mt-12 max-w-2xl rounded-chunky border-2 border-brand-red/30 bg-brand-red/5 p-6 text-center">
+        <div className="mx-auto mt-12 max-w-2xl rounded-chunky border-2 border-brand-navy/10 bg-white p-6 text-center">
+          <p className="font-display text-lg text-brand-navy">Need a Different Mix?</p>
+          <p className="mt-1 text-sm text-brand-navy/80">
+            These packages won&apos;t fit everyone. Pick exactly what you need &mdash; a logo and yard
+            signs, just a website, or anything in between &mdash; with our Brand Builder tool.
+          </p>
+          <Link href="/brand-builder" className="mt-3 inline-block font-semibold text-brand-red underline">
+            Build Your Own Quote
+          </Link>
+        </div>
+
+        <div className="mx-auto mt-6 max-w-2xl rounded-chunky border-2 border-brand-red/30 bg-brand-red/5 p-6 text-center">
           <p className="font-display text-lg text-brand-navy">Based in Ohio?</p>
           <p className="mt-1 text-sm text-brand-navy/80">
             Ohio home service and trades businesses save $500 on any package with our Rebrand Ohio offer.

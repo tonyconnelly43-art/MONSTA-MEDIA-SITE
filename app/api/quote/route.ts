@@ -13,6 +13,7 @@ type Lead = {
   message: string;
   package: string;
   promo: string;
+  items: string;
   utm_source: string;
   utm_medium: string;
   utm_campaign: string;
@@ -50,6 +51,7 @@ async function saveToDatabase(lead: Lead) {
     await sql`ALTER TABLE leads ADD COLUMN IF NOT EXISTS utm_medium TEXT`;
     await sql`ALTER TABLE leads ADD COLUMN IF NOT EXISTS utm_campaign TEXT`;
     await sql`ALTER TABLE leads ADD COLUMN IF NOT EXISTS company_website TEXT`;
+    await sql`ALTER TABLE leads ADD COLUMN IF NOT EXISTS items TEXT`;
 
     const stopToken = randomUUID();
     const hasEmail = Boolean(lead.email);
@@ -58,14 +60,14 @@ async function saveToDatabase(lead: Lead) {
     await sql`
       INSERT INTO leads (
         name, company, phone, email, message, package, promo, source, stop_token, next_follow_up_at, stopped,
-        utm_source, utm_medium, utm_campaign, company_website
+        utm_source, utm_medium, utm_campaign, company_website, items
       )
       VALUES (
         ${lead.name}, ${lead.company}, ${lead.phone}, ${lead.email || null}, ${lead.message || null},
         ${lead.package || null}, ${lead.promo || null}, 'website', ${stopToken},
         ${nextFollowUpAt}, ${!hasEmail},
         ${lead.utm_source || null}, ${lead.utm_medium || null}, ${lead.utm_campaign || null},
-        ${lead.companyWebsite || null}
+        ${lead.companyWebsite || null}, ${lead.items || null}
       )
     `;
     return { attempted: true, ok: true, stopToken };
@@ -85,9 +87,11 @@ async function sendInternalNotification(lead: Lead) {
       from: 'Monsta Media Website <onboarding@resend.dev>',
       to: siteConfig.email,
       replyTo: lead.email || undefined,
-      subject: lead.package
-        ? `Free Brand Review request (${lead.package}): ${lead.company}`
-        : `Free Brand Review request: ${lead.company}`,
+      subject: lead.items
+        ? `Brand Builder request: ${lead.company}`
+        : lead.package
+          ? `Free Brand Review request (${lead.package}): ${lead.company}`
+          : `Free Brand Review request: ${lead.company}`,
       text: [
         `Name: ${lead.name}`,
         `Company: ${lead.company}`,
@@ -96,6 +100,7 @@ async function sendInternalNotification(lead: Lead) {
         lead.email ? `Email: ${lead.email}` : null,
         lead.package ? `Package: ${lead.package}` : null,
         lead.promo ? `Promo: ${lead.promo}` : null,
+        lead.items ? `Items Requested: ${lead.items}` : null,
         lead.message ? `Message: ${lead.message}` : null,
       ]
         .filter(Boolean)
@@ -154,6 +159,7 @@ export async function POST(request: Request) {
     message,
     package: pkg,
     promo,
+    items,
     website,
     utm_source,
     utm_medium,
@@ -178,6 +184,7 @@ export async function POST(request: Request) {
     message: message?.trim() ?? '',
     package: pkg?.trim() ?? '',
     promo: promo?.trim() ?? '',
+    items: items?.trim() ?? '',
     utm_source: utm_source?.trim() ?? '',
     utm_medium: utm_medium?.trim() ?? '',
     utm_campaign: utm_campaign?.trim() ?? '',
