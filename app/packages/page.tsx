@@ -11,7 +11,7 @@ import { formatPrice, packages } from '@/lib/packages';
 export const metadata: Metadata = buildMetadata({
   title: 'Branding Packages for Home Service Businesses',
   description:
-    'Compare Monsta Media & Design branding packages: logo & brand identity, van wrap design, and full-service brand systems for trades and home service companies.',
+    'Compare Monsta Media branding packages: logo & brand identity, van wrap design, and full-service brand systems for trades and home service companies.',
   path: '/packages',
 });
 

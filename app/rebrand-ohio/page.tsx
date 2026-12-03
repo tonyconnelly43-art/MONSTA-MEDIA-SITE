@@ -10,9 +10,9 @@ const PROMO_CODE = 'rebrand-ohio';
 const DISCOUNT = 500;
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Rebrand Ohio | $500 Off Branding for Ohio Home Service Businesses',
+  title: 'Rebrand Ohio | $500 Off Branding Packages',
   description:
-    '$500 off any branding package for Ohio home service and trades businesses. Logos, van wraps, uniforms, and websites built for HVAC, plumbing, electrical, and contractors across Ohio.',
+    '$500 off any branding package for Ohio home service and trades businesses. Logos, van wraps, uniforms, and websites for HVAC, plumbing, and electrical.',
   path: '/rebrand-ohio',
 });
 

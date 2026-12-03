@@ -19,7 +19,7 @@ export const brandingPages: BrandingPage[] = [
     h1: 'Branding for HVAC Companies in Cleveland & Northfield, OH',
     metaTitle: 'Branding for HVAC Companies | Cleveland & Northfield, OH',
     metaDescription:
-      'Monsta Media & Design builds logos, van wraps, and uniform branding for HVAC companies in Cleveland, Northfield, and Northeast Ohio. Get a brand that matches your service quality.',
+      'Logos, van wraps, and uniform branding for HVAC companies in Cleveland, Northfield, and Northeast Ohio. Get a brand that matches your service quality.',
     intro:
       'HVAC companies live and die by trust. Homeowners in Cleveland and Northfield are letting your crew into their house — your branding has to say "professional" before your technician ever knocks on the door. We build logo, van wrap, and uniform systems specifically for HVAC contractors.',
     sections: [
@@ -49,7 +49,7 @@ export const brandingPages: BrandingPage[] = [
     h1: 'Van Wrap Design for Contractors in Cleveland & Northfield, OH',
     metaTitle: 'Van Wrap Design for Contractors | Cleveland & Northfield, OH',
     metaDescription:
-      'Custom van wrap design for contractors in Cleveland, Northfield, and Northeast Ohio. Turn your work van into a lead-generating billboard with Monsta Media & Design.',
+      'Custom van wrap design for contractors in Cleveland, Northfield, and Northeast Ohio. Turn your work van into a lead-generating billboard.',
     intro:
       'Your van parks in front of more potential customers than any billboard you could rent. We design full and partial van wraps for contractors across Cleveland and Northfield, Ohio built to be read at a glance and to match the rest of your brand.',
     sections: [
@@ -82,7 +82,7 @@ export const brandingPages: BrandingPage[] = [
     slug: 'logo-design-for-home-service-businesses',
     keyword: 'logo design for home service businesses',
     h1: 'Logo Design for Home Service Businesses in Cleveland & Northfield, OH',
-    metaTitle: 'Logo Design for Home Service Businesses | Cleveland & Northfield, OH',
+    metaTitle: 'Logo Design for Home Service Businesses | Cleveland, OH',
     metaDescription:
       'Custom logo design for plumbers, electricians, roofers, and other home service businesses in Cleveland, Northfield, and Northeast Ohio.',
     intro:
@@ -112,7 +112,7 @@ export const brandingPages: BrandingPage[] = [
     slug: 'branding-agency-for-trades-businesses',
     keyword: 'branding agency for trades businesses',
     h1: 'Branding Agency for Trades Businesses in Cleveland & Northfield, OH',
-    metaTitle: 'Branding Agency for Trades Businesses | Cleveland & Northfield, OH',
+    metaTitle: 'Branding Agency for Trades Businesses | Cleveland, OH',
     metaDescription:
       'Monsta Media & Design is a branding agency for trades businesses — plumbing, electrical, HVAC, roofing — serving Cleveland, Northfield, and Northeast Ohio.',
     intro:
@@ -142,7 +142,7 @@ export const brandingPages: BrandingPage[] = [
     slug: 'uniform-design-for-service-companies',
     keyword: 'uniform design for service companies',
     h1: 'Uniform Design for Service Companies in Cleveland & Northfield, OH',
-    metaTitle: 'Uniform Design for Service Companies | Cleveland & Northfield, OH',
+    metaTitle: 'Uniform Design for Service Companies | Cleveland, OH',
     metaDescription:
       'Custom uniform and apparel design for HVAC, plumbing, electrical, and other service companies in Cleveland, Northfield, and Northeast Ohio.',
     intro:
@@ -172,9 +172,9 @@ export const brandingPages: BrandingPage[] = [
     slug: 'branding-for-plumbing-companies',
     keyword: 'plumbing company branding',
     h1: 'Plumbing Company Branding in Cleveland & Northfield, OH',
-    metaTitle: 'Plumbing Branding & Plumbing Company Branding | Cleveland & Northfield, OH',
+    metaTitle: 'Plumbing Company Branding | Cleveland & Northfield, OH',
     metaDescription:
-      'Monsta Media & Design builds plumbing branding — logos, van wraps, and uniform systems — for plumbing companies in Cleveland, Northfield, and Northeast Ohio. Look as reliable as the work you do.',
+      'Logos, van wraps, and uniform systems for plumbing companies in Cleveland, Northfield, and Northeast Ohio. Look as reliable as the work you do.',
     intro:
       'A plumbing call is almost always urgent, and the homeowner is judging trustworthiness in seconds. Plumbing branding is the thing that closes that trust gap before a word is spoken, which is why we build plumbing company branding — logo, van wrap, and uniform systems — for plumbers in Cleveland and Northfield, Ohio that read as established and reliable the moment your truck pulls up.',
     sections: [
@@ -206,13 +206,14 @@ export const brandingPages: BrandingPage[] = [
       { label: 'Van Wrap Design for Contractors', href: '/branding/van-wrap-design-for-contractors' },
       { label: 'How Much Does a Van Wrap Cost?', href: '/blog/how-much-does-a-van-wrap-cost' },
       { label: 'Try the Van Wrap Test', href: '/wrap-tester' },
+      { label: 'Compare Packages', href: '/packages' },
     ],
   },
   {
     slug: 'branding-for-electrical-companies',
     keyword: 'branding for electrical companies',
     h1: 'Branding for Electrical Companies in Cleveland & Northfield, OH',
-    metaTitle: 'Branding for Electrical Companies | Cleveland & Northfield, OH',
+    metaTitle: 'Branding for Electrical Companies | Cleveland, OH',
     metaDescription:
       'Custom branding, van wraps, and uniform design for electrical contractors in Cleveland, Northfield, and Northeast Ohio. Built by Monsta Media & Design.',
     intro:

@@ -20,7 +20,7 @@ import { workItems } from '@/lib/work';
 export const metadata: Metadata = buildMetadata({
   title: 'HVAC Marketing & Branding Agency in Cleveland, OH',
   description:
-    'Monsta Media & Design builds branding, websites, and local SEO for HVAC and home service companies in Cleveland, Northfield, and Northeast Ohio. See how we help contractors get found and get hired.',
+    'Monsta Media & Design builds branding, websites, and local SEO for HVAC and home service companies in Cleveland, Northfield, and Northeast Ohio.',
   path: '/',
 });
 
@@ -302,7 +302,11 @@ export default async function HomePage({
             <Link href="/branding" className="font-semibold text-brand-red underline">
               branding for home service companies
             </Link>{' '}
-            page.
+            page, or see the{' '}
+            <Link href="/case-studies/good-hope" className="font-semibold text-brand-red underline">
+              Good Hope Air Conditioning &amp; Heating case study
+            </Link>{' '}
+            for a real example of the results.
           </p>
           <div className="mt-8 flex justify-center">
             <CTAButton href="/#free-brand-review">Get Your Free Quote</CTAButton>

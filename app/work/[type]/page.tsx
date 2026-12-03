@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Container } from '@/components/Container';
 import { CTAButton } from '@/components/CTAButton';
@@ -64,6 +65,14 @@ export default async function WorkCategoryPage({ params }: { params: Promise<{ t
             <CTAButton href="/wrap-tester">Try Wrap Reality Check</CTAButton>
           </div>
         )}
+
+        <p className="mt-10 text-center text-brand-navy/70">
+          Want to see this kind of work drive real results? Read the{' '}
+          <Link href="/case-studies/good-hope" className="font-semibold text-brand-red underline">
+            Good Hope Air Conditioning &amp; Heating case study
+          </Link>
+          .
+        </p>
       </Container>
     </>
   );

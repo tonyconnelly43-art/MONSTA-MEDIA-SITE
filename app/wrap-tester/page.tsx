@@ -6,9 +6,9 @@ import { WrapTester } from '@/components/WrapTester';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Free Van Wrap Test — 2-Second Wrap Test | Wrap Reality Check',
+  title: 'Free Van Wrap Test | Wrap Reality Check',
   description:
-    'Run a free Van Wrap Test on your design. Our 2-Second Wrap Test shows how your wrap actually reads from a distance, at a squint, or in a quick glance — not just how it looks zoomed in on your screen.',
+    'Test your van wrap design for free. See how it actually reads from a distance, at a squint, or in a quick glance — not just zoomed in on your screen.',
   path: '/wrap-tester',
 });
 
@@ -98,6 +98,9 @@ export default function WrapTesterPage() {
             </Link>
             <Link href="/branding/branding-for-plumbing-companies" className="font-semibold text-brand-cream/80 underline hover:text-white">
               Plumbing Company Branding
+            </Link>
+            <Link href="/packages" className="font-semibold text-brand-cream/80 underline hover:text-white">
+              Compare Packages
             </Link>
           </div>
         </Container>

@@ -9,7 +9,7 @@ import { buildMetadata, serviceJsonLd } from '@/lib/seo';
 export const metadata: Metadata = buildMetadata({
   title: 'Design & Branding Services for Trades Businesses',
   description:
-    'Logo design, van wrap design, uniform design, and websites for HVAC, plumbing, electrical, and other home service businesses in Cleveland and Northeast Ohio.',
+    'Logo design, van wrap design, uniform design, and websites for HVAC, plumbing, and electrical businesses in Cleveland and Northeast Ohio.',
   path: '/services',
 });
 

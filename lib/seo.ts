@@ -13,7 +13,7 @@ export function buildMetadata({ title, description, path, ogImage }: PageMetaInp
   const image = ogImage ?? '/og-default.png';
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     openGraph: {
