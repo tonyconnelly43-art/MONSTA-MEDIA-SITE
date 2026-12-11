@@ -45,38 +45,42 @@ export function CookieConsentBanner() {
   }
 
   return (
-    <div
-      ref={bannerRef}
-      role="dialog"
-      aria-live="polite"
-      aria-label="Cookie consent"
-      className="fixed inset-x-0 bottom-0 z-[100] border-t-4 border-brand-red bg-brand-navy px-4 py-5 text-brand-cream shadow-2xl sm:px-6"
-    >
-      <div className="mx-auto flex max-w-5xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm text-brand-cream/85">
-          We use cookies and analytics tools (like Google Analytics and Meta Pixel) to understand how
-          visitors use this site and measure ad performance. We don&apos;t turn these on until you say
-          it&apos;s okay. See our{' '}
-          <Link href="/privacy" className="font-bold text-brand-red hover:underline">
-            Privacy Policy
-          </Link>{' '}
-          for details.
-        </p>
-        <div className="flex shrink-0 gap-3">
-          <button
-            type="button"
-            onClick={() => choose('denied')}
-            className="rounded-chunky border-2 border-white/25 px-4 py-2 text-sm font-semibold uppercase text-brand-cream hover:border-white"
-          >
-            Necessary Only
-          </button>
-          <button
-            type="button"
-            onClick={() => choose('granted')}
-            className="rounded-chunky btn-red-gradient px-5 py-2 text-sm font-bold uppercase text-white transition-all hover:brightness-110"
-          >
-            Accept
-          </button>
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[100] flex justify-center px-3 pb-3 sm:px-6 sm:pb-6">
+      <div
+        ref={bannerRef}
+        role="dialog"
+        aria-live="polite"
+        aria-label="Cookie consent"
+        className="pointer-events-auto w-full max-w-3xl rounded-chunky border-4 border-brand-red bg-brand-navy px-4 py-3 text-brand-cream shadow-2xl sm:px-6 sm:py-4"
+      >
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+          <p className="text-xs text-brand-cream/85 sm:text-sm">
+            We use cookies and analytics tools to understand how visitors use this site.{' '}
+            <span className="hidden sm:inline">
+              We don&apos;t turn these on until you say it&apos;s okay.{' '}
+            </span>
+            See our{' '}
+            <Link href="/privacy" className="font-bold text-brand-red hover:underline">
+              Privacy Policy
+            </Link>
+            .
+          </p>
+          <div className="flex shrink-0 gap-3">
+            <button
+              type="button"
+              onClick={() => choose('denied')}
+              className="rounded-chunky border-2 border-white/25 px-3 py-1.5 text-xs font-semibold uppercase text-brand-cream hover:border-white sm:px-4 sm:py-2 sm:text-sm"
+            >
+              Necessary Only
+            </button>
+            <button
+              type="button"
+              onClick={() => choose('granted')}
+              className="rounded-chunky btn-red-gradient px-4 py-1.5 text-xs font-bold uppercase text-white transition-all hover:brightness-110 sm:px-5 sm:py-2 sm:text-sm"
+            >
+              Accept
+            </button>
+          </div>
         </div>
       </div>
     </div>
