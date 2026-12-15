@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
 import { MapPin, Palette, Shirt, Truck, Zap, Globe } from 'lucide-react';
 import { BrandMark } from '@/components/BrandMark';
@@ -138,14 +137,6 @@ export default async function HomePage({
           </div>
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
-            <div className="inline-flex items-center gap-3 rounded-full border border-white/15 bg-brand-navy/70 py-2 pl-2 pr-5 backdrop-blur-sm">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-cream">
-                <Image src="/logo-emblem.png" alt="" aria-hidden="true" width={1856} height={1958} className="h-6 w-6 object-contain" />
-              </span>
-              <span className="text-xs font-semibold uppercase tracking-widest text-brand-cream/90">
-                Van Wrap Design by Monsta Media
-              </span>
-            </div>
             <GoogleReviewsBadge />
           </div>
         </Container>
