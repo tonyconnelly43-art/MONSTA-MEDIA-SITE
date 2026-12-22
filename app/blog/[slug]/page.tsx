@@ -42,7 +42,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   return (
     <Container className="py-20">
       <article className="prose prose-headings:font-display prose-headings:text-brand-navy prose-a:text-brand-red max-w-3xl">
-        <p className="text-xs uppercase tracking-wide text-brand-navy/50">{meta.date}</p>
+        <p className="text-xs uppercase tracking-wide text-brand-navy/80">{meta.date}</p>
         <h1>{meta.title}</h1>
         <MDXRemote source={content} components={{ CTAButton }} />
       </article>

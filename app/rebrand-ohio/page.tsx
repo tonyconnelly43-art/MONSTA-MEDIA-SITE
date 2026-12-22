@@ -21,7 +21,7 @@ export default function RebrandOhioPage() {
     <>
       <section className="bg-brand-navy text-white">
         <Container className="py-16 text-center md:py-20">
-          <span className="inline-flex items-center gap-2 rounded-full border border-brand-red/60 bg-brand-red/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-brand-red">
+          <span className="inline-flex items-center gap-2 rounded-full border border-brand-red/60 bg-brand-red/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-brand-red-light">
             <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
             Ohio Home Service Businesses Only
           </span>
@@ -57,7 +57,7 @@ export default function RebrandOhioPage() {
                 )}
                 <h2 className="font-display text-2xl text-brand-navy">{pkg.name}</h2>
                 <p className="mt-1 text-sm font-semibold uppercase tracking-wide">
-                  <span className="text-brand-navy/40 line-through">{formatPrice(pkg.priceFrom)}</span>{' '}
+                  <span className="text-brand-navy/80 line-through">{formatPrice(pkg.priceFrom)}</span>{' '}
                   <span className="text-brand-red">{formatPrice(discounted)}</span>
                 </p>
                 <p className="mt-4 text-sm text-brand-navy/80">{pkg.description}</p>

@@ -15,7 +15,7 @@ export default function BrandBuilderPage() {
     <>
       <section className="bg-brand-navy py-16 text-center text-white md:py-20">
         <Container>
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">
+          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red-light">
             Build Your Own Quote
           </p>
           <h1 className="mx-auto mt-4 max-w-3xl font-display text-4xl leading-tight text-white md:text-5xl">

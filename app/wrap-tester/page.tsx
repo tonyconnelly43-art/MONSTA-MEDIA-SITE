@@ -32,7 +32,7 @@ export default function WrapTesterPage() {
     <>
       <section className="bg-brand-navy py-16 text-white md:py-20">
         <Container>
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">
+          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red-light">
             A Free Van Wrap Test From Monsta Media
           </p>
           <h1 className="mt-4 font-display text-5xl leading-[1.05] text-white md:text-6xl">

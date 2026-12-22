@@ -23,7 +23,7 @@ export default function GoodHopeCaseStudyPage() {
     <>
       <section className="relative overflow-hidden bg-gradient-to-br from-brand-navy to-brand-navy-light py-20 text-white">
         <Container className="relative">
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">Case Study</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red-light">Case Study</p>
           <h1 className="mt-4 font-display text-5xl leading-[1.05] text-white md:text-7xl">
             Good Hope Air Conditioning &amp; Heating
           </h1>
@@ -108,7 +108,7 @@ export default function GoodHopeCaseStudyPage() {
       <section className="bg-brand-navy py-16 text-white">
         <Container className="grid gap-10 md:grid-cols-2 md:items-center">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">The SEO Build</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-red-light">The SEO Build</p>
             <h2 className="mt-2 font-display text-3xl text-white md:text-4xl">
               Built to Rank in Every City Served
             </h2>
@@ -121,7 +121,7 @@ export default function GoodHopeCaseStudyPage() {
             </p>
           </div>
           <div className="rounded-chunky border border-white/10 bg-white/5 p-6">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-red">What Got Built</p>
+            <p className="text-sm font-semibold uppercase tracking-wide text-brand-red-light">What Got Built</p>
             <ul className="mt-4 space-y-3 text-sm text-brand-cream/90">
               <li>12 service &times; city landing pages across 4 cities</li>
               <li>Local business structured data (schema.org)</li>
@@ -161,7 +161,7 @@ export default function GoodHopeCaseStudyPage() {
               </div>
             ))}
           </div>
-          <p className="mt-6 text-xs text-brand-navy/50">
+          <p className="mt-6 text-xs text-brand-navy/80">
             Figures pulled directly from Google Search Console and the business&apos;s Google Business
             Profile performance data.
           </p>

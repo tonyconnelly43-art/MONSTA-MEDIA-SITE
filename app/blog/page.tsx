@@ -34,7 +34,7 @@ export default function BlogIndexPage() {
               href={`/blog/${post.slug}`}
               className="group rounded-chunky border-2 border-brand-navy/10 p-6 transition-colors hover:border-brand-red"
             >
-              <p className="text-xs font-semibold uppercase tracking-wide text-brand-navy/50">{post.date}</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-brand-navy/80">{post.date}</p>
               <h2 className="mt-2 font-display text-xl text-brand-navy group-hover:text-brand-red">
                 {post.title}
               </h2>

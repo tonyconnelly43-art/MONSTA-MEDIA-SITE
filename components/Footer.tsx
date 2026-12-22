@@ -51,7 +51,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col gap-3 text-sm">
-          <p className="font-display text-xs uppercase tracking-widest text-brand-red">Contact</p>
+          <p className="font-display text-xs uppercase tracking-widest text-brand-red-light">Contact</p>
           <p className="text-brand-cream/80">
             {siteConfig.address.locality}, {siteConfig.address.region}
             <br />
@@ -68,7 +68,7 @@ export function Footer() {
         </div>
 
         <nav aria-label="Site" className="flex flex-col gap-3 text-sm">
-          <p className="font-display text-xs uppercase tracking-widest text-brand-red">Site</p>
+          <p className="font-display text-xs uppercase tracking-widest text-brand-red-light">Site</p>
           {primaryNav.map((item) => (
             <Link key={item.href} href={item.href} className="hover:text-brand-red">
               {item.label}
@@ -77,7 +77,7 @@ export function Footer() {
         </nav>
 
         <nav aria-label="Legal" className="flex flex-col gap-3 text-sm">
-          <p className="font-display text-xs uppercase tracking-widest text-brand-red">Legal</p>
+          <p className="font-display text-xs uppercase tracking-widest text-brand-red-light">Legal</p>
           {footerNav.map((item) => (
             <Link key={item.href} href={item.href} className="hover:text-brand-red">
               {item.label}

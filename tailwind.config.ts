@@ -8,6 +8,7 @@ const config: Config = {
         brand: {
           red: '#D62828',
           'red-dark': '#A11E1E',
+          'red-light': '#FF6B6B',
           navy: '#0A1930',
           'navy-light': '#132A4E',
           cream: '#FFF7EC',

@@ -60,7 +60,7 @@ export function CookieConsentBanner() {
               We don&apos;t turn these on until you say it&apos;s okay.{' '}
             </span>
             See our{' '}
-            <Link href="/privacy" className="font-bold text-brand-red hover:underline">
+            <Link href="/privacy" className="font-bold text-brand-red-light hover:underline">
               Privacy Policy
             </Link>
             .

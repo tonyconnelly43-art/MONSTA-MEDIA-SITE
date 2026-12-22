@@ -28,7 +28,7 @@ export function BrandTransformation({
 
         <div className="mt-12 grid items-center gap-6 md:grid-cols-[1fr_auto_1fr]">
           <div className="rounded-chunky border-2 border-brand-red bg-brand-navy p-6">
-            <p className="font-display text-xl uppercase tracking-wide text-brand-red">Before</p>
+            <p className="font-display text-xl uppercase tracking-wide text-brand-red-light">Before</p>
             <ul className="mt-4 space-y-2">
               {before.map((item) => (
                 <li key={item} className="flex items-center gap-2 text-sm text-brand-cream/80">
